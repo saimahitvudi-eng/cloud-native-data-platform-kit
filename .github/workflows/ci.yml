@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install .
+
+      - name: Run tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Run demo on synthetic sample data
+        run: python examples/run_demo.py
+
+      - name: Smoke-test the CLI
+        run: |
+          cndpk quality \
+            --input examples/data/orders.json \
+            --schema examples/data/orders_schema.json \
+            --reference-time 2026-12-21T12:00:00Z > /dev/null
+          cndpk canary \
+            --baseline examples/data/sla_baseline.json \
+            --canary examples/data/sla_canary.json > /dev/null
+          cndpk gate \
+            --baseline-features examples/data/features_baseline.json \
+            --current-features examples/data/features_current.json \
+            --quality-input examples/data/orders.json \
+            --schema examples/data/orders_schema.json \
+            --baseline-sla examples/data/sla_baseline.json \
+            --canary-sla examples/data/sla_canary.json \
+            --reference-time 2026-12-21T12:00:00Z > /dev/null
