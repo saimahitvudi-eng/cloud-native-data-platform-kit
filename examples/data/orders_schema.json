@@ -1,0 +1,49 @@
+{
+  "min_records": 1,
+  "fields": {
+    "order_id": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "customer_segment": {
+      "type": "string",
+      "required": true,
+      "allowed_values": [
+        "retail",
+        "enterprise",
+        "smb"
+      ]
+    },
+    "amount_usd": {
+      "type": "number",
+      "required": true,
+      "min": 0,
+      "max": 100000
+    },
+    "quantity": {
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 1000
+    },
+    "region": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "string",
+      "required": true,
+      "allowed_values": [
+        "completed",
+        "pending",
+        "cancelled"
+      ]
+    },
+    "event_ts": {
+      "type": "timestamp",
+      "required": true,
+      "max_age_hours": 48
+    }
+  }
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "order_id": "synthetic-order-0001",
+    "customer_segment": "smb",
+    "amount_usd": 116.43,
+    "quantity": 5,
+    "region": "us-west-2",
+    "status": "completed",
+    "event_ts": "2026-12-21T06:07:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0002",
+    "customer_segment": "retail",
+    "amount_usd": 221.37,
+    "quantity": 2,
+    "region": "eu-west-1",
+    "status": "completed",
+    "event_ts": "2026-12-21T06:14:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0003",
+    "customer_segment": "smb",
+    "amount_usd": 706.75,
+    "quantity": 2,
+    "region": "us-east-1",
+    "status": "pending",
+    "event_ts": "2026-12-21T06:21:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0004",
+    "customer_segment": "smb",
+    "amount_usd": 407.76,
+    "quantity": 1,
+    "region": "us-west-2",
+    "status": "completed",
+    "event_ts": "2026-12-21T07:28:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0005",
+    "customer_segment": "retail",
+    "amount_usd": 217.08,
+    "quantity": 1,
+    "region": "eu-west-1",
+    "status": "completed",
+    "event_ts": "2026-12-21T07:35:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0006",
+    "customer_segment": "smb",
+    "amount_usd": 198.51,
+    "quantity": 7,
+    "region": "us-east-1",
+    "status": "completed",
+    "event_ts": "2026-12-21T07:42:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0007",
+    "customer_segment": "retail",
+    "amount_usd": 433.36,
+    "quantity": 5,
+    "region": "us-west-2",
+    "status": "pending",
+    "event_ts": "2026-12-21T07:49:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0008",
+    "customer_segment": "retail",
+    "amount_usd": 723.76,
+    "quantity": 3,
+    "region": "eu-west-1",
+    "status": "completed",
+    "event_ts": "2026-12-21T08:56:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0009",
+    "customer_segment": "smb",
+    "amount_usd": 408.41,
+    "quantity": 5,
+    "region": "us-east-1",
+    "status": "completed",
+    "event_ts": "2026-12-21T08:03:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0010",
+    "customer_segment": "retail",
+    "amount_usd": 213.96,
+    "quantity": 6,
+    "region": "us-west-2",
+    "status": "completed",
+    "event_ts": "2026-12-21T08:10:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0011",
+    "customer_segment": "retail",
+    "amount_usd": 99.0,
+    "quantity": 2,
+    "region": "eu-west-1",
+    "status": "pending",
+    "event_ts": "2026-12-21T08:17:00Z"
+  },
+  {
+    "order_id": "synthetic-order-0012",
+    "customer_segment": "enterprise",
+    "amount_usd": 806.95,
+    "quantity": 5,
+    "region": "us-east-1",
+    "status": "completed",
+    "event_ts": "2026-12-21T09:24:00Z"
+  }
+]
