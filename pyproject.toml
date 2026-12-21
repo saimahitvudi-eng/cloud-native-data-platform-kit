@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cloud-native-data-platform-kit"
+version = "0.1.0"
+description = "Dependency-light data-quality, SLA/canary, and ML drift/promotion checks for cloud-native data platforms on AWS."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sai Mahit Vudi" }]
+keywords = [
+    "aws",
+    "data-quality",
+    "data-platform",
+    "mlops",
+    "sla",
+    "canary",
+    "drift-detection",
+    "airflow",
+    "spark",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.scripts]
+cndpk = "cloud_native_data_platform_kit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/saimahitvudi-eng/cloud-native-data-platform-kit"
+Documentation = "https://github.com/saimahitvudi-eng/cloud-native-data-platform-kit#readme"
+
+[tool.setuptools.packages.find]
+where = ["src"]
